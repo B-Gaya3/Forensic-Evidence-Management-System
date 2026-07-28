@@ -1,0 +1,226 @@
+{
+    "abi": [
+        {
+            "inputs": [
+                {
+                    "internalType": "string",
+                    "name": "evidenceId",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "action",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "officer",
+                    "type": "string"
+                }
+            ],
+            "name": "addCustodyEvent",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "string",
+                    "name": "",
+                    "type": "string"
+                },
+                {
+                    "internalType": "uint256",
+                    "name": "",
+                    "type": "uint256"
+                }
+            ],
+            "name": "custodyLogs",
+            "outputs": [
+                {
+                    "internalType": "string",
+                    "name": "evidenceId",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "action",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "officer",
+                    "type": "string"
+                },
+                {
+                    "internalType": "uint256",
+                    "name": "timestamp",
+                    "type": "uint256"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "string",
+                    "name": "",
+                    "type": "string"
+                }
+            ],
+            "name": "evidences",
+            "outputs": [
+                {
+                    "internalType": "string",
+                    "name": "caseId",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "evidenceId",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "evidenceHash",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "ipfsCid",
+                    "type": "string"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "string",
+                    "name": "evidenceId",
+                    "type": "string"
+                }
+            ],
+            "name": "getCustodyCount",
+            "outputs": [
+                {
+                    "internalType": "uint256",
+                    "name": "",
+                    "type": "uint256"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "string",
+                    "name": "evidenceId",
+                    "type": "string"
+                },
+                {
+                    "internalType": "uint256",
+                    "name": "index",
+                    "type": "uint256"
+                }
+            ],
+            "name": "getCustodyEvent",
+            "outputs": [
+                {
+                    "internalType": "string",
+                    "name": "",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "",
+                    "type": "string"
+                },
+                {
+                    "internalType": "uint256",
+                    "name": "",
+                    "type": "uint256"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "string",
+                    "name": "evidenceId",
+                    "type": "string"
+                }
+            ],
+            "name": "getEvidence",
+            "outputs": [
+                {
+                    "internalType": "string",
+                    "name": "",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "",
+                    "type": "string"
+                }
+            ],
+            "stateMutability": "view",
+            "type": "function"
+        },
+        {
+            "inputs": [
+                {
+                    "internalType": "string",
+                    "name": "caseId",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "evidenceId",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "evidenceHash",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "ipfsCid",
+                    "type": "string"
+                },
+                {
+                    "internalType": "string",
+                    "name": "officer",
+                    "type": "string"
+                }
+            ],
+            "name": "storeEvidence",
+            "outputs": [],
+            "stateMutability": "nonpayable",
+            "type": "function"
+        }
+    ],
+    "contract_address": "0xc63957030A6d4b41b56c71658048DFd319785286"
+}
